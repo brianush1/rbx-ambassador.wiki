@@ -21,6 +21,10 @@ game.Players.PlayerAdded:Connect(function(player)
         player:Kick(result) -- result stores the ambassador (a function in this case) and the error
     end
 end)
+
+game.Players.PlayerRemoving:Connect(function(player)
+    Ambassador:Cleanup(player)
+end)
 ```
 
 Result:
