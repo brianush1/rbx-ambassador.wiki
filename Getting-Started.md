@@ -20,4 +20,8 @@ game.Players.PlayerAdded:Connect(function(player)
     
     myAmbassador:ClientPrint("Hello, World!")
 end)
+
+game.Players.PlayerRemoving:Connect(function(player)
+    Ambassador:Cleanup(player)
+end)
 ```
