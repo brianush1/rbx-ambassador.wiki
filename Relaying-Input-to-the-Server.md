@@ -23,4 +23,8 @@ game.Players.PlayerAdded:Connect(function(player)
         end
     })
 end)
+
+game.Players.PlayerRemoving:Connect(function(player)
+    Ambassador:Cleanup(player)
+end)
 ```
