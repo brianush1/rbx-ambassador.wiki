@@ -1,3 +1,5 @@
+**Note:** This is only an example and should never be done in an actual game due to latency issues.
+
 Client:
 
 ```lua
