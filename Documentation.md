@@ -1,5 +1,12 @@
 # Server
 ````lua
+Event Ambassador.DataReceived(player: Player, name: string, data: any)
+````
+Fires whenever any data is received from the client side.
+
+***
+
+````lua
 Ambassador:Send(name: string, player: Player, data: any)
 ````
 Sends `data` to the client, retaining all of its functions and values. Note that values may be cached, so if the data is a reference (function, table, etc.), and its contents are updated but not the reference itself, it is important to clone it first before sending.
@@ -26,6 +33,13 @@ Ambassador:Cleanup(player: Player)
 Cleans up any Ambassador resources. **If this function is not called, Ambassador will break upon the player's rejoining of the game.**
 
 # Client
+````lua
+Event Ambassador.DataReceived(name: string, data: any)
+````
+Fires whenever any data is received from the server side.
+
+***
+
 ````lua
 Ambassador:Send(name: string, data: any)
 ````
